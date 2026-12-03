@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-flask" %}
-{% set version = "0.66b2" %}
+{% set version = "0.66b3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_flask-{{ version }}.tar.gz
-  sha256: 3983cbf4c67588f1ade7fd68458e3345e434a879bf3f51a7e2e9e7be903bfae6
+  sha256: 5223f1d58ced3eba15db9540a43f5bdd18950fe4099cc3a83b23e26c38adfe9f
 
 build:
   noarch: python
@@ -22,10 +22,10 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation ==0.66b2
-    - opentelemetry-instrumentation-wsgi ==0.66b2
-    - opentelemetry-semantic-conventions ==0.66b2
-    - opentelemetry-util-http ==0.66b2
+    - opentelemetry-instrumentation ==0.66b3
+    - opentelemetry-instrumentation-wsgi ==0.66b3
+    - opentelemetry-semantic-conventions ==0.66b3
+    - opentelemetry-util-http ==0.66b3
     - packaging >=21.0
     - flask >=1.0
 
